@@ -50,19 +50,19 @@ export default function LandingPage() {
           testimonials={[
             {
               name: "Sarah Johnson",              handle: "Visitor",              testimonial: "A bit of everything here and pleasant atmosphere with shops and eateries!",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-businessman-standing-office_23-2147899580.jpg",              imageAlt: "Sarah Johnson"
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-businessman-standing-office_23-2147899580.jpg?_wi=1",              imageAlt: "Sarah Johnson"
             },
             {
               name: "Michael Chen",              handle: "Regular Guest",              testimonial: "Awesome food, great atmosphere and professional and attentive staff.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg",              imageAlt: "Michael Chen"
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg?_wi=1",              imageAlt: "Michael Chen"
             },
             {
               name: "Emily Rodriguez",              handle: "Traveler",              testimonial: "Great stop during our travels. So many options and plenty of space.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-business-woman-standing-with-crossed-arms_23-2148095676.jpg",              imageAlt: "Emily Rodriguez"
+              imageSrc: "http://img.b2bpic.net/free-photo/happy-business-woman-standing-with-crossed-arms_23-2148095676.jpg?_wi=1",              imageAlt: "Emily Rodriguez"
             },
             {
               name: "David Kim",              handle: "Local",              testimonial: "Busy and lively with amazing food.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiley-business-man_23-2148514859.jpg",              imageAlt: "David Kim"
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiley-business-man_23-2148514859.jpg?_wi=1",              imageAlt: "David Kim"
             }
           ]}
           buttons={[
@@ -91,13 +91,13 @@ export default function LandingPage() {
           description="Discover what makes Hope Plaza special. From culinary delights to essential services."
           features={[
             {
-              id: "1",              title: "Dining",              description: "Discover local favorites and must-try restaurants. From comfort food to quick bites, there's something for every appetite.",              tag: "Culinary",              imageSrc: "http://img.b2bpic.net/free-photo/assortment-kitchenware-white-tableview-white-round-table-with-stacks-white-plates-empt_132075-14139.jpg",              imageAlt: "Restaurant dining experience"
+              id: "1",              title: "Dining",              description: "Discover local favorites and must-try restaurants. From comfort food to quick bites, there's something for every appetite.",              tag: "Culinary",              imageSrc: "http://img.b2bpic.net/free-photo/assortment-kitchenware-white-tableview-white-round-table-with-stacks-white-plates-empt_132075-14139.jpg?_wi=1",              imageAlt: "Restaurant dining experience"
             },
             {
-              id: "2",              title: "Shops & Services",              description: "Barbershops, specialty stores, and everyday essentials all in one convenient location.",              tag: "Services",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-woman-wearing-face-mask-store_23-2149148472.jpg",              imageAlt: "Retail shops and services"
+              id: "2",              title: "Shops & Services",              description: "Barbershops, specialty stores, and everyday essentials all in one convenient location.",              tag: "Services",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-woman-wearing-face-mask-store_23-2149148472.jpg?_wi=1",              imageAlt: "Retail shops and services"
             },
             {
-              id: "3",              title: "Coffee & Relaxation",              description: "Grab coffee, take a walk around the plaza, and enjoy a relaxed atmosphere loved by locals.",              tag: "Leisure",              imageSrc: "http://img.b2bpic.net/free-photo/young-couple-enjoying-time-restaurant_23-2147891122.jpg",              imageAlt: "Coffee shop and plaza courtyard"
+              id: "3",              title: "Coffee & Relaxation",              description: "Grab coffee, take a walk around the plaza, and enjoy a relaxed atmosphere loved by locals.",              tag: "Leisure",              imageSrc: "http://img.b2bpic.net/free-photo/young-couple-enjoying-time-restaurant_23-2147891122.jpg?_wi=1",              imageAlt: "Coffee shop and plaza courtyard"
             }
           ]}
           animationType="slide-up"
@@ -110,16 +110,16 @@ export default function LandingPage() {
         <TestimonialCardTwelve
           testimonials={[
             {
-              id: "1",              name: "Sarah Johnson",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-businessman-standing-office_23-2147899580.jpg",              imageAlt: "Sarah Johnson"
+              id: "1",              name: "Sarah Johnson",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-businessman-standing-office_23-2147899580.jpg?_wi=2",              imageAlt: "Sarah Johnson"
             },
             {
-              id: "2",              name: "Michael Chen",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg",              imageAlt: "Michael Chen"
+              id: "2",              name: "Michael Chen",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-young-handsome-successful-man_1163-5475.jpg?_wi=2",              imageAlt: "Michael Chen"
             },
             {
-              id: "3",              name: "Emily Rodriguez",              imageSrc: "http://img.b2bpic.net/free-photo/happy-business-woman-standing-with-crossed-arms_23-2148095676.jpg",              imageAlt: "Emily Rodriguez"
+              id: "3",              name: "Emily Rodriguez",              imageSrc: "http://img.b2bpic.net/free-photo/happy-business-woman-standing-with-crossed-arms_23-2148095676.jpg?_wi=2",              imageAlt: "Emily Rodriguez"
             },
             {
-              id: "4",              name: "David Kim",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiley-business-man_23-2148514859.jpg",              imageAlt: "David Kim"
+              id: "4",              name: "David Kim",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-smiley-business-man_23-2148514859.jpg?_wi=2",              imageAlt: "David Kim"
             },
             {
               id: "5",              name: "Jessica Martinez",              imageSrc: "http://img.b2bpic.net/free-photo/real-professional-smiling-businesswoman-looking-confident-determined-face-expression-standing-suit-white-background_1258-123234.jpg",              imageAlt: "Jessica Martinez"
@@ -141,22 +141,22 @@ export default function LandingPage() {
           description="Discover the diverse dining, shopping, and service options at Hope Plaza."
           products={[
             {
-              id: "1",              name: "Restaurants",              price: "Visit",              imageSrc: "http://img.b2bpic.net/free-photo/assortment-kitchenware-white-tableview-white-round-table-with-stacks-white-plates-empt_132075-14139.jpg",              imageAlt: "Restaurant options"
+              id: "1",              name: "Restaurants",              price: "Visit",              imageSrc: "http://img.b2bpic.net/free-photo/assortment-kitchenware-white-tableview-white-round-table-with-stacks-white-plates-empt_132075-14139.jpg?_wi=2",              imageAlt: "Restaurant options"
             },
             {
-              id: "2",              name: "Cafes & Coffee",              price: "Explore",              imageSrc: "http://img.b2bpic.net/free-photo/young-couple-enjoying-time-restaurant_23-2147891122.jpg",              imageAlt: "Coffee shops"
+              id: "2",              name: "Cafes & Coffee",              price: "Explore",              imageSrc: "http://img.b2bpic.net/free-photo/young-couple-enjoying-time-restaurant_23-2147891122.jpg?_wi=2",              imageAlt: "Coffee shops"
             },
             {
-              id: "3",              name: "Barbershop & Services",              price: "Browse",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-woman-wearing-face-mask-store_23-2149148472.jpg",              imageAlt: "Services available"
+              id: "3",              name: "Barbershop & Services",              price: "Browse",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-woman-wearing-face-mask-store_23-2149148472.jpg?_wi=2",              imageAlt: "Services available"
             },
             {
-              id: "4",              name: "Specialty Stores",              price: "Shop",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-woman-wearing-face-mask-store_23-2149148472.jpg",              imageAlt: "Specialty retail"
+              id: "4",              name: "Specialty Stores",              price: "Shop",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-woman-wearing-face-mask-store_23-2149148472.jpg?_wi=3",              imageAlt: "Specialty retail"
             },
             {
-              id: "5",              name: "Local Favorites",              price: "Discover",              imageSrc: "http://img.b2bpic.net/free-photo/assortment-kitchenware-white-tableview-white-round-table-with-stacks-white-plates-empt_132075-14139.jpg",              imageAlt: "Local businesses"
+              id: "5",              name: "Local Favorites",              price: "Discover",              imageSrc: "http://img.b2bpic.net/free-photo/assortment-kitchenware-white-tableview-white-round-table-with-stacks-white-plates-empt_132075-14139.jpg?_wi=3",              imageAlt: "Local businesses"
             },
             {
-              id: "6",              name: "Pizza & Bites",              price: "Order",              imageSrc: "http://img.b2bpic.net/free-photo/assortment-kitchenware-white-tableview-white-round-table-with-stacks-white-plates-empt_132075-14139.jpg",              imageAlt: "Quick dining"
+              id: "6",              name: "Pizza & Bites",              price: "Order",              imageSrc: "http://img.b2bpic.net/free-photo/assortment-kitchenware-white-tableview-white-round-table-with-stacks-white-plates-empt_132075-14139.jpg?_wi=4",              imageAlt: "Quick dining"
             }
           ]}
           textboxLayout="default"
@@ -172,13 +172,13 @@ export default function LandingPage() {
           description="Conveniently located with quick access from Route 1, Hope Plaza is a perfect stop whether you're running errands, meeting friends for lunch, or exploring local favorites."
           features={[
             {
-              id: "1",              title: "Ample Parking",              description: "Convenient parking right at your doorstep with plenty of accessible spaces for all visitors.",              tag: "Parking",              imageSrc: "http://img.b2bpic.net/free-vector/taxi-app-interface_23-2148483658.jpg",              imageAlt: "Parking information"
+              id: "1",              title: "Ample Parking",              description: "Convenient parking right at your doorstep with plenty of accessible spaces for all visitors.",              tag: "Parking",              imageSrc: "http://img.b2bpic.net/free-vector/taxi-app-interface_23-2148483658.jpg?_wi=1",              imageAlt: "Parking information"
             },
             {
-              id: "2",              title: "Quick Highway Access",              description: "Just minutes off Route 1 for easy access from anywhere in the region.",              tag: "Location",              imageSrc: "http://img.b2bpic.net/free-vector/taxi-app-interface_23-2148483658.jpg",              imageAlt: "Location map"
+              id: "2",              title: "Quick Highway Access",              description: "Just minutes off Route 1 for easy access from anywhere in the region.",              tag: "Location",              imageSrc: "http://img.b2bpic.net/free-vector/taxi-app-interface_23-2148483658.jpg?_wi=2",              imageAlt: "Location map"
             },
             {
-              id: "3",              title: "Walkable Layout",              description: "Beautiful plaza design encourages leisurely strolls between shops, restaurants, and services.",              tag: "Design",              imageSrc: "http://img.b2bpic.net/free-vector/taxi-app-interface_23-2148483658.jpg",              imageAlt: "Plaza layout"
+              id: "3",              title: "Walkable Layout",              description: "Beautiful plaza design encourages leisurely strolls between shops, restaurants, and services.",              tag: "Design",              imageSrc: "http://img.b2bpic.net/free-vector/taxi-app-interface_23-2148483658.jpg?_wi=3",              imageAlt: "Plaza layout"
             }
           ]}
           animationType="slide-up"
